@@ -1,0 +1,1 @@
+#siempre que tenga un int(input)
